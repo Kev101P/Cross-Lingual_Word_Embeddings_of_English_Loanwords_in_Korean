@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 192,
+    "rep_cos_to_centroid": 0.9986696839332581,
+    "rep_sentence": "It happens to all the sports people."
+  },
+  {
+    "cluster": 1,
+    "size": 30,
+    "rep_cos_to_centroid": 0.9989033937454224,
+    "rep_sentence": "I hope for her own sake that her passports are in order."
+  }
+]

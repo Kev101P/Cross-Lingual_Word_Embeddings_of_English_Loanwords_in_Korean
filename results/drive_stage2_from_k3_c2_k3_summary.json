@@ -1,0 +1,20 @@
+[
+  {
+    "cluster": 0,
+    "size": 270,
+    "rep_cos_to_centroid": 0.9986438751220703,
+    "rep_sentence": "\"\"\"If the maiden wishes to drive the man out of his wits for love...\"\"\""
+  },
+  {
+    "cluster": 1,
+    "size": 128,
+    "rep_cos_to_centroid": 0.9991409182548523,
+    "rep_sentence": "I don't often take them for a drive."
+  },
+  {
+    "cluster": 2,
+    "size": 637,
+    "rep_cos_to_centroid": 0.9991386532783508,
+    "rep_sentence": "You will now drive quite quickly in front of here."
+  }
+]

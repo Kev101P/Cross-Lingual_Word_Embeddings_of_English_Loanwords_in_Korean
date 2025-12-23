@@ -1,0 +1,20 @@
+[
+  {
+    "cluster": 0,
+    "size": 47,
+    "rep_cos_to_centroid": 0.9994944334030151,
+    "rep_sentence": "Well, right here is where you start your diet, boy."
+  },
+  {
+    "cluster": 1,
+    "size": 14,
+    "rep_cos_to_centroid": 0.998794436454773,
+    "rep_sentence": "especially in the months of June and July, to this same base of its diet lacks them."
+  },
+  {
+    "cluster": 2,
+    "size": 23,
+    "rep_cos_to_centroid": 0.9992539882659912,
+    "rep_sentence": "I'm on a diet."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 73,
+    "rep_cos_to_centroid": 0.9986169934272766,
+    "rep_sentence": "For some time you have been saying this she has to sign a document"
+  },
+  {
+    "cluster": 1,
+    "size": 89,
+    "rep_cos_to_centroid": 0.9983736872673035,
+    "rep_sentence": "\"\"\"Is there a sign or something?\"\"\""
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "cluster": 0,
+    "size": 305,
+    "rep_cos_to_centroid": 0.9987403750419617,
+    "rep_sentence": "You and I would probably also be driven to confess mysterious talents with the help of such tools."
+  },
+  {
+    "cluster": 1,
+    "size": 599,
+    "rep_cos_to_centroid": 0.9991640448570251,
+    "rep_sentence": "If you don't drive through the light, I'll kill you."
+  },
+  {
+    "cluster": 2,
+    "size": 130,
+    "rep_cos_to_centroid": 0.9991534352302551,
+    "rep_sentence": "Do you always make love to girls when you take them for a drive?"
+  }
+]

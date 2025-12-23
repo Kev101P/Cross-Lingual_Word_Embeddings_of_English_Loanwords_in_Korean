@@ -1,0 +1,285 @@
+=== Cluster 0 (n=320) ===
+
+#1  cos_to_center=0.9991
+The driver, he is afraid.
+
+#2  cos_to_center=0.9991
+I know it for sure, he was a donkey driver.
+
+#3  cos_to_center=0.9991
+Else the driver might go to sleep
+
+#4  cos_to_center=0.9990
+He's still just a common driver, who...
+
+#5  cos_to_center=0.9990
+Of course, I'm just a driver.
+
+#6  cos_to_center=0.9990
+We want to see if that dumb Swede driver can identify her.
+
+#7  cos_to_center=0.9990
+- So you're the driver, eh?
+
+#8  cos_to_center=0.9990
+Give a good money to this driver ... and tell him that his duty was accomplished.
+
+#9  cos_to_center=0.9990
+(She'll move to Nizwa with a hired driver.)
+
+#10  cos_to_center=0.9990
+"""The life of a log driver is so erratic!"
+
+#11  cos_to_center=0.9989
+Actually, I'm the driver who just dropped off your husband.
+
+#12  cos_to_center=0.9989
+Now I am the new driver.
+
+#13  cos_to_center=0.9989
+I'll marry an engine driver any day , it wouldn't be the first time either.
+
+#14  cos_to_center=0.9989
+"no ordinary driver holds the reigns."""
+
+#15  cos_to_center=0.9989
+That driver is now a manager and the company owes him a great deal.
+
+
+=== Cluster 1 (n=300) ===
+
+#1  cos_to_center=0.9975
+Drive carefully!
+
+#2  cos_to_center=0.9974
+Drive slowly now, while we're passing it.
+
+#3  cos_to_center=0.9972
+Driver, to the house, please.
+
+#4  cos_to_center=0.9972
+Driver, step on it, will ya?
+
+#5  cos_to_center=0.9972
+Drive it in there.
+
+#6  cos_to_center=0.9971
+Driver, you're a good man.
+
+#7  cos_to_center=0.9971
+Drive out of sight of the house.
+
+#8  cos_to_center=0.9971
+Drive into town and face them if you dare.
+
+#9  cos_to_center=0.9970
+Driver, go ahead!
+
+#10  cos_to_center=0.9969
+Drive around the corner here out of sight of the house.
+
+#11  cos_to_center=0.9968
+Drive carefully I'm going in...
+
+#12  cos_to_center=0.9968
+Driver, drive around the park.
+
+#13  cos_to_center=0.9967
+Drive slowly
+
+#14  cos_to_center=0.9967
+Drive me to the railroad station.
+
+#15  cos_to_center=0.9967
+Drive out the damned magician before it is too late.
+
+
+=== Cluster 2 (n=1035) ===
+
+#1  cos_to_center=0.9991
+I've tried to drive that woman out of Osage.
+
+#2  cos_to_center=0.9990
+You will now drive quite quickly in front of here.
+
+#3  cos_to_center=0.9989
+And Mr. Blake let me drive for a while.
+
+#4  cos_to_center=0.9989
+If you'd care to drive out, I'll show it to you.
+
+#5  cos_to_center=0.9989
+It was awfully good of you to let me drive back with you, Henry.
+
+#6  cos_to_center=0.9989
+The two of us will just drive there.
+
+#7  cos_to_center=0.9989
+I don't know, it's not gonna be easy to drive away from, but there you go.
+
+#8  cos_to_center=0.9988
+you ought to drive it straight into the Spree
+
+#9  cos_to_center=0.9988
+I wonder if you'd be good enough to ask him to drive up here.
+
+#10  cos_to_center=0.9988
+I'll hold it together while you drive.
+
+#11  cos_to_center=0.9988
+- You promised to drive me further out.
+
+#12  cos_to_center=0.9988
+- Hey look, I'm going to drive now.
+
+#13  cos_to_center=0.9988
+For some reason he decided to drive them home himself.
+
+#14  cos_to_center=0.9988
+And I feel you could drive it home.
+
+#15  cos_to_center=0.9988
+You've got to drive the devil out first.
+
+=== Stage2 Cluster 0 (n=270) ===
+
+#1  cos_to_center=0.9986
+"""If the maiden wishes to drive the man out of his wits for love..."""
+
+#2  cos_to_center=0.9986
+"""You have driven him to his death."""
+
+#3  cos_to_center=0.9985
+"""lf the maiden wishes to drive the man out of his wits for love..."""
+
+#4  cos_to_center=0.9985
+You must come, Inge.... ...You've no right to drive me to despair!
+
+#5  cos_to_center=0.9985
+but I know for certain that the English will all be driven out of France
+
+#6  cos_to_center=0.9985
+You can drive me out of town with these girls but you can't escape the truth.
+
+#7  cos_to_center=0.9984
+"""We had been driven mad by hunger and the cold."
+
+#8  cos_to_center=0.9984
+It drives the guards nearly crazy.
+
+#9  cos_to_center=0.9984
+Mother, that girl will drive me mad.
+
+#10  cos_to_center=0.9984
+You're enough to drive anyone out of his senses.
+
+#11  cos_to_center=0.9983
+You are enough to drive anyone out of his senses.
+
+#12  cos_to_center=0.9983
+She had the notion that somehow her mother had driven her wonderful father away when her father was, in fact, an alcoholic.
+
+#13  cos_to_center=0.9983
+"""How long will you let the Gentiles continue to drive us away?"""
+
+#14  cos_to_center=0.9983
+The horse is to be driven to death.
+
+#15  cos_to_center=0.9983
+do you intend to drive my crew completely crazy?
+
+
+=== Stage2 Cluster 1 (n=128) ===
+
+#1  cos_to_center=0.9991
+I don't often take them for a drive.
+
+#2  cos_to_center=0.9990
+I just went for a drive.
+
+#3  cos_to_center=0.9990
+if it's nice tomorrow, all three of us can go for a drive.
+
+#4  cos_to_center=0.9989
+Well, sometimes she likes to go for a drive.
+
+#5  cos_to_center=0.9989
+- Let's go for a drive.
+
+#6  cos_to_center=0.9988
+But you must be tired after your drive.
+
+#7  cos_to_center=0.9988
+- I just went for a drive.
+
+#8  cos_to_center=0.9987
+Do you always make love to girls when you take them for a drive?
+
+#9  cos_to_center=0.9987
+(Ready to go for a drive)
+
+#10  cos_to_center=0.9986
+"I'd like to go for a drive to the ""Bois"""
+
+#11  cos_to_center=0.9986
+And he said that if it was nice tomorrow, the three of us could go for a drive in his car.
+
+#12  cos_to_center=0.9986
+Dan's taking me for a long drive.
+
+#13  cos_to_center=0.9986
+Yeah, well when Kelly makes his drive, he'll be on the green in two.
+
+#14  cos_to_center=0.9986
+We figured it'd be better to go for a drive... than to roam around Paris.
+
+#15  cos_to_center=0.9986
+Could we go for a drive together?
+
+
+=== Stage2 Cluster 2 (n=637) ===
+
+#1  cos_to_center=0.9991
+You will now drive quite quickly in front of here.
+
+#2  cos_to_center=0.9991
+If you'd care to drive out, I'll show it to you.
+
+#3  cos_to_center=0.9991
+I've tried to drive that woman out of Osage.
+
+#4  cos_to_center=0.9991
+It was awfully good of you to let me drive back with you, Henry.
+
+#5  cos_to_center=0.9991
+And Mr. Blake let me drive for a while.
+
+#6  cos_to_center=0.9991
+The two of us will just drive there.
+
+#7  cos_to_center=0.9990
+I wonder if you'd be good enough to ask him to drive up here.
+
+#8  cos_to_center=0.9990
+- Hey look, I'm going to drive now.
+
+#9  cos_to_center=0.9990
+"You can drive all the way to Zion, for all I care!"""
+
+#10  cos_to_center=0.9990
+you ought to drive it straight into the Spree
+
+#11  cos_to_center=0.9989
+I don't know, it's not gonna be easy to drive away from, but there you go.
+
+#12  cos_to_center=0.9989
+Then will you drive with me tomorrow afternoon at four?
+
+#13  cos_to_center=0.9989
+I'm going to drive by my house.
+
+#14  cos_to_center=0.9989
+I'll hold it together while you drive.
+
+#15  cos_to_center=0.9989
+She may drive down tonight when she gets my wire.

@@ -1,0 +1,20 @@
+[
+  {
+    "cluster": 0,
+    "size": 320,
+    "rep_cos_to_centroid": 0.9991002082824707,
+    "rep_sentence": "The driver, he is afraid."
+  },
+  {
+    "cluster": 1,
+    "size": 300,
+    "rep_cos_to_centroid": 0.9975146055221558,
+    "rep_sentence": "Drive carefully!"
+  },
+  {
+    "cluster": 2,
+    "size": 1035,
+    "rep_cos_to_centroid": 0.9990878105163574,
+    "rep_sentence": "I've tried to drive that woman out of Osage."
+  }
+]

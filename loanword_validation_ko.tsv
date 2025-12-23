@@ -1,0 +1,11 @@
+word	language	total_count	dominant_form	pass_threshold
+talent	ko	13	latin	False
+stan	ko	0	N/A	False
+haul	ko	5	hangul	False
+drive	ko	202	hangul	True
+sign	ko	1050	hangul	True
+tmi	ko	0	N/A	False
+diet	ko	87	hangul	True
+tension	ko	0	N/A	False
+health	ko	31	hangul	True
+sports	ko	318	hangul	True

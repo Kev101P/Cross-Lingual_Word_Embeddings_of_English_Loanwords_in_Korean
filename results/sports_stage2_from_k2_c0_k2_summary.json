@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 119,
+    "rep_cos_to_centroid": 0.9990913271903992,
+    "rep_sentence": "I have a neat little sports job out there –"
+  },
+  {
+    "cluster": 1,
+    "size": 73,
+    "rep_cos_to_centroid": 0.9977294206619263,
+    "rep_sentence": "But you're all alike...cheap sports!"
+  }
+]

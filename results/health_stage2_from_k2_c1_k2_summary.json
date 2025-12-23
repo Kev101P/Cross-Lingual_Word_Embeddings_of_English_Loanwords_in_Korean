@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 132,
+    "rep_cos_to_centroid": 0.9990424513816833,
+    "rep_sentence": "Let's drink to his health."
+  },
+  {
+    "cluster": 1,
+    "size": 366,
+    "rep_cos_to_centroid": 0.9993258118629456,
+    "rep_sentence": "But we're going away... on account of your health."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 240,
+    "rep_cos_to_centroid": 0.727584719657898,
+    "rep_sentence": "Does he know how to drive?"
+  },
+  {
+    "cluster": 1,
+    "size": 254,
+    "rep_cos_to_centroid": 0.7421528697013855,
+    "rep_sentence": "- Let's go for a drive."
+  }
+]

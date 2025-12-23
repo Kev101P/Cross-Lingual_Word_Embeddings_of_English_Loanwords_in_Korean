@@ -1,0 +1,20 @@
+[
+  {
+    "cluster": 0,
+    "size": 47,
+    "rep_cos_to_centroid": 0.9987837672233582,
+    "rep_sentence": "Yeah, you want to sign this, sir?"
+  },
+  {
+    "cluster": 1,
+    "size": 89,
+    "rep_cos_to_centroid": 0.9983736872673035,
+    "rep_sentence": "\"\"\"Is there a sign or something?\"\"\""
+  },
+  {
+    "cluster": 2,
+    "size": 26,
+    "rep_cos_to_centroid": 0.9982838034629822,
+    "rep_sentence": "I have a signed document."
+  }
+]

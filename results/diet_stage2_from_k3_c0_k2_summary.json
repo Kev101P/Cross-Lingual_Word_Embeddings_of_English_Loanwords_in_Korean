@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 31,
+    "rep_cos_to_centroid": 0.9991582632064819,
+    "rep_sentence": "I'm on a diet."
+  },
+  {
+    "cluster": 1,
+    "size": 53,
+    "rep_cos_to_centroid": 0.9993993043899536,
+    "rep_sentence": "And now we're going to start our diet with it."
+  }
+]

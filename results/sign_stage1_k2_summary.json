@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 162,
+    "rep_cos_to_centroid": 0.998156726360321,
+    "rep_sentence": "A sign for the shepherds."
+  },
+  {
+    "cluster": 1,
+    "size": 214,
+    "rep_cos_to_centroid": 0.9971122741699219,
+    "rep_sentence": "[You used the song as a signal] [to coordinate with each other] [and assassinated a government official.]"
+  }
+]

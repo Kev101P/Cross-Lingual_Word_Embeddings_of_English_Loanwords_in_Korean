@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 35,
+    "rep_cos_to_centroid": 0.9991855621337891,
+    "rep_sentence": "이미 다 읽어봤으니, 대처 씨 사인하고 집에 가죠"
+  },
+  {
+    "cluster": 1,
+    "size": 15,
+    "rep_cos_to_centroid": 0.9986258149147034,
+    "rep_sentence": "사인을 원합니다"
+  }
+]

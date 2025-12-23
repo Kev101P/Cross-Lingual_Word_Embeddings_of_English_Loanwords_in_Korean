@@ -1,0 +1,14 @@
+[
+  {
+    "cluster": 0,
+    "size": 191,
+    "rep_cos_to_centroid": 0.9989382028579712,
+    "rep_sentence": "I wish I weren't so disgustingly healthy."
+  },
+  {
+    "cluster": 1,
+    "size": 498,
+    "rep_cos_to_centroid": 0.9992092847824097,
+    "rep_sentence": "But we're going away on account of your health."
+  }
+]
